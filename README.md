@@ -1,19 +1,12 @@
-# Grounded RAG PDF Q&A
+# PDF answers with page citations
 
-[![tests](https://github.com/Nadercr7/rag-pdf-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/Nadercr7/rag-pdf-qa/actions/workflows/ci.yml)
+![Ask the handbook](overview.png)
 
-A small, production-quality **Retrieval-Augmented Generation** chatbot that answers questions
-**only** from your PDF documents — with **document + page citations** on every answer and a hard
-guardrail: if the answer isn't in the documents, it replies exactly
+Full-time staff get 20 days off. What about contractors? The sample handbook never says.
 
-> **"I couldn't find this in the documents."**
+[Case study](https://nadercr7.github.io/work/rag-pdf-qa/) · [Try sample passages](https://nadercr7.github.io/applied-ai-workbench/site/#policy) · [Evaluation questions](eval/golden.yaml)
 
-Built on a **100% free stack** (Google Gemini free tier + Chroma + Streamlit), fully
-**provider-agnostic**: switch to OpenAI with one env var.
-
-**Live demo: <https://rag-pdf-7.streamlit.app>** — hosted free on Streamlit Community
-Cloud; the first load after idle can take a few seconds. Live-deployment proof shots:
-[grounded](screenshots/03_live_grounded.png) · [not-found](screenshots/04_live_not_found.png).
+The full app uses Streamlit and Chroma. Provider pricing and quotas depend on your account. The online sample above runs keyword matches and includes saved retrievals.
 
 ![App home](screenshots/00_home.png)
 
